@@ -1,0 +1,333 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 ERPGenex SaaS\", \"col\": 12}}, {\"id\": \"erpgenex-saas-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>ERPGenex SaaS</b></span>\", \"col\": 12}}, {\"id\": \"erpgenex-saas-ops\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Operations</b></span>\", \"col\": 12}}, {\"id\": \"erpgenex-saas-op0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Tenant\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Subscription\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Provisioning Request\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Plan\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Application\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Settings\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Customer Account\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Domain\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Package\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op9\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Invoice\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op10\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Payment\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op11\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Usage Snapshot\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op12\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Audit Log\", \"col\": 4}}, {\"id\": \"erpgenex-saas-op13\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SaaS Notification Log\", \"col\": 4}}, {\"id\": \"erpgenex-saas-rpt\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Reports</b></span>\", \"col\": 12}}, {\"id\": \"erpgenex-saas-kpi\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>KPIs</b></span>\", \"col\": 12}}, {\"id\": \"erpgenex-saas-chr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Charts</b></span>\", \"col\": 12}}]",
+ "creation": "2026-07-08 17:15:47.073323",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "es-line-cloud",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "SaaS Manager",
+ "links": [
+  {
+   "hidden": 0,
+   "icon": "es-line-zap",
+   "is_query_report": 0,
+   "label": "\u2699\ufe0f Tenants & Subscriptions",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-table-view",
+   "is_query_report": 0,
+   "label": "SaaS Tenant",
+   "link_count": 0,
+   "link_to": "SaaS Tenant",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-table-view",
+   "is_query_report": 0,
+   "label": "SaaS Subscription",
+   "link_count": 0,
+   "link_to": "SaaS Subscription",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-people",
+   "is_query_report": 0,
+   "label": "SaaS Customer Account",
+   "link_count": 0,
+   "link_to": "SaaS Customer Account",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-zap",
+   "is_query_report": 0,
+   "label": "\ud83d\udcc1 Provisioning",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-table-view",
+   "is_query_report": 0,
+   "label": "Provisioning Request",
+   "link_count": 0,
+   "link_to": "Provisioning Request",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-table-view",
+   "is_query_report": 0,
+   "label": "SaaS Domain",
+   "link_count": 0,
+   "link_to": "SaaS Domain",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-zap",
+   "is_query_report": 0,
+   "label": "\ud83d\udcb0 Catalog & Billing",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-table-view",
+   "is_query_report": 0,
+   "label": "SaaS Plan",
+   "link_count": 0,
+   "link_to": "SaaS Plan",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-table-view",
+   "is_query_report": 0,
+   "label": "SaaS Package",
+   "link_count": 0,
+   "link_to": "SaaS Package",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-table-view",
+   "is_query_report": 0,
+   "label": "SaaS Application",
+   "link_count": 0,
+   "link_to": "SaaS Application",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-filetype",
+   "is_query_report": 0,
+   "label": "SaaS Invoice",
+   "link_count": 0,
+   "link_to": "SaaS Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "icon-money-coins-1",
+   "is_query_report": 0,
+   "label": "SaaS Payment",
+   "link_count": 0,
+   "link_to": "SaaS Payment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-zap",
+   "is_query_report": 0,
+   "label": "\ud83d\udcdc Monitoring & Settings",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-settings",
+   "is_query_report": 0,
+   "label": "SaaS Settings",
+   "link_count": 0,
+   "link_to": "SaaS Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-table-view",
+   "is_query_report": 0,
+   "label": "SaaS Usage Snapshot",
+   "link_count": 0,
+   "link_to": "SaaS Usage Snapshot",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-check",
+   "is_query_report": 0,
+   "label": "SaaS Audit Log",
+   "link_count": 0,
+   "link_to": "SaaS Audit Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "es-line-table-view",
+   "is_query_report": 0,
+   "label": "SaaS Notification Log",
+   "link_count": 0,
+   "link_to": "SaaS Notification Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-05 20:33:34.930513",
+ "modified_by": "Administrator",
+ "module": "ERPGenex SaaS",
+ "name": "SaaS Manager",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "Platform & Administration",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 13.02,
+ "shortcuts": [
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "icon": "organization",
+   "label": "SaaS Tenant",
+   "link_to": "SaaS Tenant",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "icon": "link",
+   "label": "SaaS Subscription",
+   "link_to": "SaaS Subscription",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "icon": "play",
+   "label": "Provisioning Request",
+   "link_to": "Provisioning Request",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "icon": "list",
+   "label": "SaaS Plan",
+   "link_to": "SaaS Plan",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "icon": "grid",
+   "label": "SaaS Application",
+   "link_to": "SaaS Application",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "icon": "setting",
+   "label": "SaaS Settings",
+   "link_to": "SaaS Settings",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "icon": "users",
+   "label": "SaaS Customer Account",
+   "link_to": "SaaS Customer Account",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "List",
+   "icon": "web",
+   "label": "SaaS Domain",
+   "link_to": "SaaS Domain",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "icon": "package",
+   "label": "SaaS Package",
+   "link_to": "SaaS Package",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "icon": "receipt",
+   "label": "SaaS Invoice",
+   "link_to": "SaaS Invoice",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "icon": "credit-card",
+   "label": "SaaS Payment",
+   "link_to": "SaaS Payment",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "icon": "chart",
+   "label": "SaaS Usage Snapshot",
+   "link_to": "SaaS Usage Snapshot",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "icon": "file",
+   "label": "SaaS Audit Log",
+   "link_to": "SaaS Audit Log",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "icon": "notification",
+   "label": "SaaS Notification Log",
+   "link_to": "SaaS Notification Log",
+   "type": "DocType"
+  }
+ ],
+ "title": "SaaS Manager"
+}
