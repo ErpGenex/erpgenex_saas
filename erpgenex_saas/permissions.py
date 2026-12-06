@@ -21,7 +21,7 @@ def get_tenant_permission_query(user):
 	}, pluck="tenant")
 			if not tenants:
 				return "1=0"
-			return "`tabSaaS Tenant`.name in ({})".format(", ".join(repr(t) for t in tenants))
+			return "`tabSaaS Tenant`.`name` in ({})".format(", ".join(repr(t) for t in tenants))
 
 		# Other users have no access
 		return "1=0"
@@ -51,7 +51,7 @@ def get_subscription_permission_query(user):
 	}, pluck="tenant")
 			if not tenants:
 				return "1=0"
-			return "`tabSaaS Subscription`.tenant in ({})".format(", ".join(repr(t) for t in tenants))
+			return "`tabSaaS Subscription`.`tenant` in ({})".format(", ".join(repr(t) for t in tenants))
 
 		# Other users have no access
 		return "1=0"
@@ -77,7 +77,7 @@ def get_activity_wizard_permission_query(user):
 
 		# SaaS Customers can only see their own wizards
 		if "SaaS Customer" in frappe.get_roles(user):
-			return "`tabActivity Selection Wizard`.owner = {}".format(repr(user))
+			return "`tabActivity Selection Wizard`.`owner` = {}".format(repr(user))
 
 		# Other users have no access
 		return "1=0"
