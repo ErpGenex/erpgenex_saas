@@ -209,12 +209,12 @@
  "name": "ERPGenex SaaS",
  "number_cards": [],
  "owner": "Administrator",
- "parent_page": "Platform & Administration",
+ "parent_page": "Admin",
  "public": 1,
  "quick_lists": [],
  "restrict_to_domain": "",
  "roles": [],
- "sequence_id": 12.02,
+ "sequence_id": 70.0,
  "shortcuts": [
   {
    "color": "Cyan",
@@ -329,5 +329,5 @@
    "type": "DocType"
   }
  ],
- "title": "ERPGenex SaaS"
+ "title": "SaaS Manager"
 }
