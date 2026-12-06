@@ -16,7 +16,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "\u2699\ufe0f Tenants & Subscriptions",
+   "label": "⚙️ Tenants & Subscriptions",
    "link_count": 0,
    "onboard": 0,
    "type": "Card Break"
@@ -58,7 +58,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "\ud83d\udcc1 Provisioning",
+   "label": "📁 Provisioning",
    "link_count": 0,
    "onboard": 0,
    "type": "Card Break"
@@ -89,7 +89,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "\ud83d\udcb0 Catalog & Billing",
+   "label": "💰 Catalog & Billing",
    "link_count": 0,
    "onboard": 0,
    "type": "Card Break"
@@ -140,7 +140,7 @@
   },
   {
    "hidden": 0,
-   "icon": "icon-money-coins-1",
+   "icon": "es-line-payments",
    "is_query_report": 0,
    "label": "SaaS Payment",
    "link_count": 0,
@@ -153,7 +153,7 @@
    "hidden": 0,
    "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "\ud83d\udcdc Monitoring & Settings",
+   "label": "📜 Monitoring & Settings",
    "link_count": 0,
    "onboard": 0,
    "type": "Card Break"
@@ -219,7 +219,7 @@
   {
    "color": "Cyan",
    "doc_view": "List",
-   "icon": "organization",
+   "icon": "es-line-group",
    "label": "SaaS Tenant",
    "link_to": "SaaS Tenant",
    "type": "DocType"
@@ -227,7 +227,7 @@
   {
    "color": "Blue",
    "doc_view": "List",
-   "icon": "link",
+   "icon": "es-line-link",
    "label": "SaaS Subscription",
    "link_to": "SaaS Subscription",
    "type": "DocType"
@@ -235,7 +235,7 @@
   {
    "color": "Purple",
    "doc_view": "List",
-   "icon": "play",
+   "icon": "es-solid-play",
    "label": "Provisioning Request",
    "link_to": "Provisioning Request",
    "type": "DocType"
@@ -243,7 +243,7 @@
   {
    "color": "Orange",
    "doc_view": "List",
-   "icon": "list",
+   "icon": "es-line-table-view",
    "label": "SaaS Plan",
    "link_to": "SaaS Plan",
    "type": "DocType"
@@ -251,7 +251,7 @@
   {
    "color": "Green",
    "doc_view": "List",
-   "icon": "grid",
+   "icon": "es-line-tiles",
    "label": "SaaS Application",
    "link_to": "SaaS Application",
    "type": "DocType"
@@ -259,7 +259,7 @@
   {
    "color": "Red",
    "doc_view": "List",
-   "icon": "setting",
+   "icon": "es-line-settings",
    "label": "SaaS Settings",
    "link_to": "SaaS Settings",
    "type": "DocType"
@@ -267,7 +267,7 @@
   {
    "color": "Teal",
    "doc_view": "List",
-   "icon": "users",
+   "icon": "es-line-people",
    "label": "SaaS Customer Account",
    "link_to": "SaaS Customer Account",
    "type": "DocType"
@@ -275,7 +275,7 @@
   {
    "color": "Pink",
    "doc_view": "List",
-   "icon": "web",
+   "icon": "es-line-web",
    "label": "SaaS Domain",
    "link_to": "SaaS Domain",
    "type": "DocType"
@@ -283,7 +283,7 @@
   {
    "color": "Cyan",
    "doc_view": "List",
-   "icon": "package",
+   "icon": "es-line-storage",
    "label": "SaaS Package",
    "link_to": "SaaS Package",
    "type": "DocType"
@@ -291,7 +291,7 @@
   {
    "color": "Blue",
    "doc_view": "List",
-   "icon": "receipt",
+   "icon": "es-line-payments",
    "label": "SaaS Invoice",
    "link_to": "SaaS Invoice",
    "type": "DocType"
@@ -299,7 +299,7 @@
   {
    "color": "Purple",
    "doc_view": "List",
-   "icon": "credit-card",
+   "icon": "es-line-payments",
    "label": "SaaS Payment",
    "link_to": "SaaS Payment",
    "type": "DocType"
@@ -307,7 +307,7 @@
   {
    "color": "Orange",
    "doc_view": "List",
-   "icon": "chart",
+   "icon": "es-line-chart",
    "label": "SaaS Usage Snapshot",
    "link_to": "SaaS Usage Snapshot",
    "type": "DocType"
@@ -315,7 +315,7 @@
   {
    "color": "Green",
    "doc_view": "List",
-   "icon": "file",
+   "icon": "es-line-filetype",
    "label": "SaaS Audit Log",
    "link_to": "SaaS Audit Log",
    "type": "DocType"
@@ -323,7 +323,7 @@
   {
    "color": "Red",
    "doc_view": "List",
-   "icon": "notification",
+   "icon": "es-line-notifications",
    "label": "SaaS Notification Log",
    "link_to": "SaaS Notification Log",
    "type": "DocType"
