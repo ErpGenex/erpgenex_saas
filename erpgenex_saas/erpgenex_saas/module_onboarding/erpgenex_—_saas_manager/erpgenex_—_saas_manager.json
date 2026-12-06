@@ -1,0 +1,41 @@
+{
+ "allow_roles": [
+  {
+   "role": "Desk User"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "creation": "2026-12-05 23:16:25.793377",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "https://frappe.io/framework",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-06 15:30:24.597759",
+ "modified_by": "Administrator",
+ "module": "ERPGenex SaaS",
+ "name": "ERPGENEX \u2014 SaaS Manager",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "ERPGENEX-WS-saas_manager-01-saas_tenant"
+  },
+  {
+   "step": "ERPGENEX-WS-saas_manager-02-saas_subscription"
+  },
+  {
+   "step": "ERPGENEX-WS-saas_manager-03-provisioning_request"
+  },
+  {
+   "step": "ERPGENEX-WS-saas_manager-04-saas_plan"
+  },
+  {
+   "step": "ERPGENEX-WS-saas_manager-home"
+  }
+ ],
+ "subtitle": "Guided setup for this workspace.",
+ "success_message": "You are ready to work in SaaS Manager.",
+ "title": "SaaS Manager"
+}

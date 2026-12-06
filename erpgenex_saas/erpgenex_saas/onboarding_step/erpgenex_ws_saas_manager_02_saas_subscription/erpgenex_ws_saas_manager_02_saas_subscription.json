@@ -1,0 +1,21 @@
+{
+ "action": "Create Entry",
+ "action_label": "Create",
+ "creation": "2026-12-05 23:16:25.756944",
+ "description": "Create or review your first **SaaS Subscription** record from this workspace.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-06 15:30:24.562081",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-saas_manager-02-saas_subscription",
+ "owner": "Administrator",
+ "reference_document": "SaaS Subscription",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Get started with SaaS Subscription",
+ "validate_action": 1
+}
