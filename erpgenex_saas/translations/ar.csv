@@ -1,7 +1,7 @@
  / mo,/ mo
 / month,/ شهر
 / year,/ سنة
-52+ modular ERPGenex applications. Pick only what you need.,52+ modular ERPGenex applications. Pick only what you need.
+52+ modular ERPGenex applications. Pick only what you need.,52+ معياري ERPGenex التطبيقات. Pick فقط ماذا أنت يحتاج.
 About,حول
 Access URL,رابط الوصول
 Account,حساب
@@ -27,7 +27,7 @@ AI & Intelligence,الذكاء الاصطناعي والتحليلات
 All,الكل
 All activities,كل الأنشطة
 All branches,كل الفروع
-All rights reserved.,All rights reserved.
+All rights reserved.,الكل الحقوق reserved.
 Allocated Port,مخصص المنفذ
 Allocated Port Register,سجل مخصص المنفذ
 ALM,إدارة الأصول والخصوم
@@ -37,10 +37,10 @@ Analytics,التحليلات
 Annual,سنوي
 Annual Price,السعر السنوي
 API,واجهة API
-API Limit Per Day,API Limit Per Day
-API Rate Limit Per Minute,API Rate Limit Per Minute
+API Limit Per Day,واجهة API حد لكل يوم
+API Rate Limit Per Minute,واجهة API السعر حد لكل دقيقة
 App Marketplace,تطبيق السوق
-App Slug,App Slug
+App Slug,تطبيق Slug
 App Store,متجر التطبيقات
 Application,تطبيق
 Application installation started successfully.,Application installation started successfully.
@@ -96,8 +96,8 @@ Channel,قناة
 Chart,مخطط
 Chart of Accounts,دليل الحسابات
 Checkout — ERPGenex SaaS,Checkout — ERPGenex Saa S
-Choose Monthly or Annual billing,Choose Monthly or Annual billing
-Choose your plan,Choose your plan
+Choose Monthly or Annual billing,Choose شهري أو سنوي فوترة
+Choose your plan,Choose خاصتك مخطط
 Close,إغلاق
 Closed,مغلق
 Commission Accrual,استحقاق العمولات
@@ -128,12 +128,12 @@ Cost Center,مركز التكلفة
 Country,الدولة
 CPU Cores,CPU Cores
 Create,إنشاء
-Create a site from the dashboard before subscribing.,Create a site from the dashboard before subscribing.
+Create a site from the dashboard before subscribing.,أنشئ موقع من لوحة معلومات قبل subscribing.
 Create Account,إنشاء حساب
 Create or review your first **Provisioning Request** record from this workspace.,أنشئ أو راجع أول سجل **طلب التجهيز** من مساحة العمل هذه.
-Create or review your first **SaaS Plan** record from this workspace.,Create or review your first **Saa S Plan** record from this workspace.
-Create or review your first **SaaS Subscription** record from this workspace.,Create or review your first **Saa S Subscription** record from this workspace.
-Create or review your first **SaaS Tenant** record from this workspace.,Create or review your first **Saa S Tenant** record from this workspace.
+Create or review your first **SaaS Plan** record from this workspace.,أنشئ أو راجع أول سجل **Saa S الخطة** من مساحة العمل هذه.
+Create or review your first **SaaS Subscription** record from this workspace.,أنشئ أو راجع أول سجل **Saa S الاشتراك** من مساحة العمل هذه.
+Create or review your first **SaaS Tenant** record from this workspace.,أنشئ أو راجع أول سجل **Saa S المستأجر** من مساحة العمل هذه.
 Create Site,أنشئ الموقع
 Credit Engine,محرك الائتمان
 Credit Risk,مخاطر الائتمان
@@ -151,10 +151,10 @@ Customer Portal Only,العميل بوابة فقط
 Dashboard,لوحة معلومات
 Database Password,كلمة مرور قاعدة البيانات
 Database Size (GB),قاعدة البيانات حجم (GB)
-Database {0} dropped,Database {0} dropped
+Database {0} dropped,قاعدة البيانات {0} dropped
 "Database, apps, SSL, workspace, and users — provisioned automatically.","قاعدة البيانات, تطبيقات, SSL, مساحة عمل, و مستخدمون — جُهّز تلقائيًا."
-Default Download Expiry Hours,افتراضي تحميل انتهاء ساعات
-Default Grace Period Days,Default Grace Period Days
+Default Download Expiry Hours,افتراضي تحميل انتهاء الصلاحية ساعات
+Default Grace Period Days,افتراضي Grace الفترة الأيام
 Default Trial Days,افتراضي تجربة أيام
 Delete,حذف
 Deployment,النشر
@@ -169,23 +169,23 @@ Development Project Register,سجل مشاريع التطوير
 Development project register,سجل مشاريع التطوير
 Disabled Reason,معطّل السبب
 Display Name,اسم العرض
-Distribution,Distribution
-Distribution Type,Distribution Type
+Distribution,التوزيع
+Distribution Type,نوع التوزيع
 DNS Verified,DNS مُحقَّق
 Documentation,توثيق
 Documents & Integration,المستندات والتكامل
 Domain,النطاق
 Domain Name,اسم النطاق
 Domain Type,نوع النطاق
-Domains Allowed,Domains Allowed
+Domains Allowed,النطاقات مسموح
 Downgrade,تخفيض
 downgrade,تخفيض
 Download Count,تحميل عدد
 Download URL,رابط التحميل
-Download via the secure link generated for your account,Download via the secure link generated for your account
+Download via the secure link generated for your account,تنزيل via آمن رابط مولّد لـ خاصتك حساب
 DRAFT,مسودة
 Draft,مسودة
-Duration (seconds),Duration (seconds)
+Duration (seconds),مدة (الثواني)
 E-Invoice,الفاتورة الإلكترونية
 Edit,تعديل
 Education,التعليم
@@ -200,14 +200,14 @@ Engineering Consulting,الاستشارات الهندسية
 Enterprise,المؤسسات
 Enterprise License,ترخيص المؤسسات
 Enterprise Only,المؤسسات فقط
-Enterprise SaaS Platform,Enterprise Saa S Platform
-Enterprise-grade multi-tenant ERP platform. Premium infrastructure for modern businesses.,Enterprise-grade multi-tenant ERP platform. Premium infrastructure for modern businesses.
+Enterprise SaaS Platform,المؤسسات Saa S المنصة
+Enterprise-grade multi-tenant ERP platform. Premium infrastructure for modern businesses.,المؤسسات درجة multi مستأجر تخطيط موارد المؤسسات منصة. مميز infrastructure لـ modern businesses.
 ERP Applications,تطبيقات ERP
 Erpgenex Property Mgmt,إدارة العقارات
 Erpgenex Realestate Dev,التطوير العقاري
 Erpgenex Realestate Sales,التسويق العقاري
 ERPGenex SaaS,ERPGenex Saa S
-ERPGenex SaaS — Enterprise Cloud Platform,ERPGenex Saa S — Enterprise Cloud Platform
+ERPGenex SaaS — Enterprise Cloud Platform,ERPGenex Saa S — المؤسسات سحابة المنصة
 ERPGENEX — Core ERP,ERPGENEX — ERP الأساسي
 ERPGENEX — Dashboard,ERPGENEX — لوحة المعلومات
 error,خطأ
@@ -224,11 +224,11 @@ Expired,منتهي
 Expires On,ينتهي في
 Explore Plans →,استكشف خطط →
 Explore this workspace,استكشف مساحة العمل
-Extra Services Amount,Extra Services Amount
-Extra Storage Amount,Extra Storage Amount
+Extra Services Amount,Extra الخدمات المبلغ
+Extra Storage Amount,Extra التخزين المبلغ
 Extra Storage Price Per GB,سعر التخزين الإضافي لكل GB
 Extra User Price,سعر المستخدم الإضافي
-Extra Users Amount,Extra Users Amount
+Extra Users Amount,Extra مستخدمون المبلغ
 Factoring,التخصيم
 Failed,فشل
 Failed Provisioning,فشل التجهيز
@@ -246,7 +246,7 @@ Finance Group,المجموعة المالية
 Finance SoD Blocks,حظر فصل المهام (SoD)
 Finance Workcenter,مركز عمل المالية
 Fixed Assets,الأصول الثابتة
-Flexible ErpGenex tenant,Flexible Erp Genex tenant
+Flexible ErpGenex tenant,Flexible تخطيط موارد المؤسسات Genex مستأجر
 Flexible plans for every stage of growth. Switch or cancel anytime.,Flexible plans for every stage of growth. Switch or cancel anytime.
 Form,نموذج
 Free,مجاني
@@ -257,23 +257,23 @@ Generated at,أُنشئ في
 Generated by,أُنشئ بواسطة
 Get Started,احصل بدأ
 Get started with Provisioning Request,ابدأ بطلب التجهيز
-Get started with SaaS Plan,Get started with Saa S Plan
-Get started with SaaS Subscription,Get started with Saa S Subscription
-Get started with SaaS Tenant,Get started with Saa S Tenant
-GitHub,Git Hub
+Get started with SaaS Plan,خطة ابدأ بـ Saa S
+Get started with SaaS Subscription,ابدأ بـ Saa S الاشتراك
+Get started with SaaS Tenant,ابدأ بـ Saa S المستأجر
+GitHub,Git مركز
 GitHub Access Granted,Git Hub Access Granted
-GitHub Access Token,Git Hub Access Token
-GitHub Access Token is recommended when private source-code downloads are enabled.,Git Hub Access Token is recommended when private source-code downloads are enabled.
-GitHub Distribution,Git Hub Distribution
-GitHub Organization,Git Hub Organization
-GitHub Username,Git Hub Username
-GitLab,Git Lab
+GitHub Access Token,Git مركز الوصول رمز
+GitHub Access Token is recommended when private source-code downloads are enabled.,Git مركز الوصول رمز هو موصى به عند خاص مصدر رمز downloads هم مفعّل.
+GitHub Distribution,Git مركز التوزيع
+GitHub Organization,Git مركز منظمة
+GitHub Username,Git مركز اسم المستخدم
+GitLab,Git مختبر
 GL Account,حساب GL
 Global Defaults,الإعدادات العامة
 Governance,الحوكمة
 Governance Overview,نظرة عامة على الحوكمة
 Grace Period,فترة السماح
-Grace Period Days,Grace Period Days
+Grace Period Days,Grace الفترة الأيام
 Growth,النمو
 Guest,زائر
 Handover & defects (snagging),التسليم والعيوب
@@ -283,7 +283,7 @@ Health Status,حالة الصحة
 Healthcare,الرعاية الصحية
 Healthy,سليم
 Help,مساعدة
-Helpdesk,Helpdesk
+Helpdesk,مكتب مساعدة
 Home,الرئيسية
 HR,الموارد البشرية
 IFRS 16 Liability,التزام الإيجار IFRS 16
@@ -294,12 +294,12 @@ Included Applications,Included Applications
 Included Storage (GB),التخزين المشمول (GB)
 Included Users,المستخدمون المشمولون
 Industry Solutions,حلول القطاعات
-Initial Provisioning,Initial Provisioning
+Initial Provisioning,أولي التجهيز
 Insights,رؤى وتحليلات
 Install,تثبيت
 Install Application,تثبيت تطبيق
 Install Apps,تثبيت التطبيقات
-Install the app on your tenant site,Install the app on your tenant site
+Install the app on your tenant site,تثبيت تطبيق في خاصتك مستأجر موقع
 Installed,المُثبَّت
 Installed Applications,التطبيقات المُثبَّتة
 Internal,داخلي
@@ -313,7 +313,7 @@ Invoice,الفاتورة
 Invoice Date,تاريخ الفاتورة
 Is Active,هو نشط
 Is Primary Contact,هو أساسي جهة اتصال
-Issued,Issued
+Issued,صادر
 Item,الصنف
 Journal Entry,قيد يومية
 Land & project charter,الأرض وميثاق المشروع
@@ -332,7 +332,7 @@ Leasing & occupancy (IFRS 16 / IPSAS rent),التأجير والإشغال (IFRS
 Leasing Finance,التمويل التأجيري
 Leasing Mandate,تفويض تأجير
 Legacy (Auto-synced),قديم (آلي متزامن)
-Legacy alias for Root Domain in Subdomain mode,Legacy alias for Root Domain in Subdomain mode
+Legacy alias for Root Domain in Subdomain mode,قديم alias لـ الجذر النطاق في Subdomain وضع
 License Key,الترخيص مفتاح
 License Type,نوع الترخيص
 Lifetime,مدى الحياة
@@ -349,9 +349,9 @@ Logout,تسجيل الخروج
 Maintenance — service requests,الصيانة — طلبات الخدمة
 Management Agreement,اتفاقية إدارة
 Manufacturing,التصنيع
-MariaDB Root Password,Maria DB Root Password
+MariaDB Root Password,Maria قاعدة بيانات الجذر كلمة المرور
 Max Port,الحد الأقصى المنفذ
-Maximum number of sites allowed for this plan (leave empty for unlimited),Maximum number of sites allowed for this plan (leave empty for unlimited)
+Maximum number of sites allowed for this plan (leave empty for unlimited),الحد الأقصى الرقم من مواقع مسموح لـ هذا خطة (إجازة فارغ لـ غير محدود)
 Maximum Sites,الحد الأقصى للمواقع
 Maximum Users,الحد الأقصى للمستخدمين
 Menu,القائمة
@@ -367,7 +367,7 @@ My work,عملي
 Name,الاسم
 New,جديد
 No applications found,لا تطبيقات وُجد
-No applications installed yet. Use the marketplace below to add apps.,No applications installed yet. Use the marketplace below to add apps.
+No applications installed yet. Use the marketplace below to add apps.,لا التطبيقات مُثبَّت بعد. الاستخدام سوق تحت إلى إضافة التطبيقات.
 No description available.,لا الوصف متاح.
 None,لا شيء
 Notes,ملاحظات
@@ -380,7 +380,7 @@ Omnexa Purchase Settings,إعدادات مشتريات Omnexa
 Omnexa Sales Settings,إعدادات مبيعات Omnexa
 Omnexa Settings,إعدادات Omnexa
 Omnexa Stock Settings,إعدادات مخزون Omnexa
-One URL per line.,One URL per line.
+One URL per line.,واحد رابط لكل خط.
 Open,مفتوح
 Open download link,فتح تحميل رابط
 Open Invoices,الفواتير المفتوحة
@@ -388,7 +388,7 @@ Open report Compliance Exceptions Dashboard,فتح تقرير لوحة استث�
 Operating Scenarios,سيناريوهات التشغيل
 Operational Risk,المخاطر التشغيلية
 Optional,اختياري
-Optional when the subscription is for a single paid app.,Optional when the subscription is for a single paid app.
+Optional when the subscription is for a single paid app.,اختياري عند اشتراك هو لـ مفرد مدفوع تطبيق.
 Other,أخرى
 Overdue,متأخر
 Owner reporting & trust accounting,تقارير الملاك والحسابات الائتمانية
@@ -400,19 +400,19 @@ Paid Amount,المبلغ المدفوع
 Partially Paid,مدفوع جزئياً
 Password,كلمة المرور
 Paused,موقوف
-Pay the one-time source-code price,Pay the one-time source-code price
-Pay via PayPal on the platform account,Pay via Pay Pal on the platform account
-Payload,Payload
+Pay the one-time source-code price,سداد واحد وقت مصدر رمز سعر
+Pay via PayPal on the platform account,سداد via سداد Pal في منصة حساب
+Payload,حمولة
 payment,الدفع
 Payment Entry,سند قبض/صرف
-Payment is registered against the configured PayPal business account.,Payment is registered against the configured Pay Pal business account.
+Payment is registered against the configured PayPal business account.,السداد هو مسجّل against مُعدّ سداد Pal أعمال حساب.
 Payment Plan Item,بند خطة السداد
 "Payment recorded, license generated, and installation started.","Payment recorded, license generated, and installation started."
-PayPal Business Email must be {0},Pay Pal Business Email must be {0}
+PayPal Business Email must be {0},سداد Pal أعمال البريد الإلكتروني يجب يكون {0}
 PENDING,قيد الانتظار
 Pending,قيد الانتظار
 Pending Payment,قيد الانتظار السداد
-Pending Verification,Pending Verification
+Pending Verification,قيد الانتظار التحقق
 PENDING_APPROVAL,قيد الموافقة
 Permit Milestone,معلم التصريح
 Plan,الخطة
@@ -461,7 +461,7 @@ Provider,المزود
 Provisioned,جُهّز
 Provisioned On,جُهِّز في
 Provisioning,التجهيز
-Provisioning Progress,Provisioning Progress
+Provisioning Progress,التجهيز التقدم
 Provisioning Request,طلب التجهيز
 Provisioning Request Register,سجل طلب التجهيز
 Provisioning Stage Log,سجل التجهيز المرحلة
@@ -486,9 +486,9 @@ RE Unit Inventory,مخزون وحدات التطوير
 RE unit inventory (sales),مخزون وحدات البيع
 RE Unit Inventory Overview,نظرة عامة على مخزون الوحدات
 Real Estate,العقارات
-Receive a lifetime EGX license key,Receive a lifetime EGX license key
+Receive a lifetime EGX license key,استلام مدى الحياة EGX ترخيص مفتاح
 Receive the EGX activation key,Receive the EGX activation key
-Recommended,Recommended
+Recommended,موصى به
 Reference,المرجع
 Refresh,تحديث
 Refunded,مُسترد
@@ -511,7 +511,7 @@ Repository Access Token,المستودع الوصول رمز
 Repository Is Private,المستودع هو خاص
 Repository Provider,المستودع المزود
 Repository URL,رابط المستودع
-Repository URL for this application. Paid apps must remain private.,Repository URL for this application. Paid apps must remain private.
+Repository URL for this application. Paid apps must remain private.,يجب أن رابط المستودع لـ هذا تطبيق. مدفوع التطبيقات remain private.
 Request Type,نوع الطلب
 Requested By,طُلب بواسطة
 Require Private Repositories,Require Private Repositories
@@ -524,44 +524,44 @@ Restaurant,المطاعم
 Resume,استئناف
 "Return here for shortcuts, charts, and lists for **Audit & Compliance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **التدقيق والامتثال**.
 "Return here for shortcuts, charts, and lists for **Core ERP**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ERP الأساسي**.
-"Return here for shortcuts, charts, and lists for **ERPGenex SaaS**.","Return here for shortcuts, charts, and lists for **ERPGenex Saa S**."
+"Return here for shortcuts, charts, and lists for **SaaS Manager**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **Saa S Manager**.
 Revoked,ملغى
 Revoked On,ملغى في
 Rollback,تراجع
 Root Domain,النطاق الجذري
-Root Domain is required in Subdomain mode,Root Domain is required in Subdomain mode
+Root Domain is required in Subdomain mode,النطاق الجذري مطلوب في Subdomain mode
 Running,قيد التشغيل
-SaaS Application,SaaS تطبيق
-SaaS Application Register,SaaS تطبيق سجل
-SaaS Application Summary,SaaS تطبيق ملخص
-SaaS Audit Log,Saa S Audit Log
-SaaS Audit Log Register,Saa S Audit Log Register
-SaaS Customer,SaaS العميل
-SaaS Customer Account,Saa S Customer Account
-SaaS Customer Account Register,Saa S Customer Account Register
-SaaS Domain,Saa S Domain
-SaaS Domain Register,Saa S Domain Register
-SaaS Invoice,SaaS فاتورة
-SaaS Invoice Register,SaaS فاتورة سجل
-SaaS License,SaaS ترخيص
-SaaS License Register,SaaS ترخيص سجل
+SaaS Application,Saa S تطبيق
+SaaS Application Register,سجل Saa S تطبيق
+SaaS Application Summary,ملخص Saa S تطبيق
+SaaS Audit Log,سجل Saa S تدقيق
+SaaS Audit Log Register,سجل سجل Saa S تدقيق
+SaaS Customer,Saa S العميل
+SaaS Customer Account,حساب Saa S العميل
+SaaS Customer Account Register,سجل حساب Saa S العميل
+SaaS Domain,Saa S النطاق
+SaaS Domain Register,سجل Saa S النطاق
+SaaS Invoice,فاتورة Saa S
+SaaS Invoice Register,سجل فاتورة Saa S
+SaaS License,Saa S الترخيص
+SaaS License Register,سجل Saa S الترخيص
 SaaS Manager,Saa S Manager
-SaaS Notification Log,Saa S Notification Log
-SaaS Notification Log Register,Saa S Notification Log Register
+SaaS Notification Log,سجل Saa S إشعار
+SaaS Notification Log Register,سجل سجل Saa S إشعار
 SaaS Package,Saa S Package
-SaaS Package Application,Saa S Package Application
-SaaS Package Register,Saa S Package Register
-SaaS Payment,SaaS الدفع
-SaaS Payment Register,SaaS الدفع سجل
-SaaS Plan,Saa S Plan
-SaaS Settings,SaaS الإعدادات
-SaaS Source Download Link,Saa S Source Download Link
-SaaS Source Purchase,Saa S Source Purchase
-SaaS Subscription,SaaS اشتراك
-SaaS Subscription License,SaaS اشتراك ترخيص
-SaaS Tenant,SaaS مستأجر
-SaaS Tenant Register,SaaS مستأجر سجل
-SaaS Usage Snapshot,Saa S Usage Snapshot
+SaaS Package Application,Saa S حزمة تطبيق
+SaaS Package Register,Saa S حزمة تسجيل
+SaaS Payment,Saa S السداد
+SaaS Payment Register,سجل Saa S السداد
+SaaS Plan,Saa S الخطة
+SaaS Settings,إعدادات Saa S
+SaaS Source Download Link,Saa S المصدر تنزيل رابط
+SaaS Source Purchase,Saa S المصدر شراء
+SaaS Subscription,Saa S الاشتراك
+SaaS Subscription License,Saa S الاشتراك الترخيص
+SaaS Tenant,Saa S المستأجر
+SaaS Tenant Register,سجل Saa S المستأجر
+SaaS Usage Snapshot,Saa S الاستخدام لقطة
 Sales Booking,حجز بيع
 Sales booking register,سجل حجوزات البيع
 Sales Commission Accrual,استحقاق عمولات المبيعات
@@ -571,7 +571,7 @@ Sales Lead,عميل محتمل
 Sales Portal,بوابة المبيعات
 Sales Register,سجل المبيعات
 Sandbox,Sandbox
-Sandbox PayPal Business Email is required in Sandbox mode,Sandbox Pay Pal Business Email is required in Sandbox mode
+Sandbox PayPal Business Email is required in Sandbox mode,Sandbox سداد Pal أعمال البريد الإلكتروني مطلوب في Sandbox mode
 Save,حفظ
 Save 20%,حفظ 20%
 Scenario,سيناريو
@@ -587,8 +587,8 @@ Sent,مُرسل
 Server Host,مضيف الخادم
 Server IP,IP الخادم
 Server Port,منفذ الخادم
-Service Creation,Service Creation
-Service PID,Service PID
+Service Creation,خدمة إنشاء
+Service PID,خدمة PID
 Service Status,حالة الخدمة
 Services,الخدمات
 Settings,الإعدادات
@@ -596,10 +596,10 @@ Shortcut,اختصار
 Show Key,عرض مفتاح
 "Shows apps on your tenant sites with subscription, license, and source-code status.",يعرض التطبيقات على مواقع المستأجر مع حالة الاشتراك والترخيص والمصدر.
 Sign In,توقيع في
-"Sign in to view installed applications, license keys, and subscription status.","Sign in to view installed applications, license keys, and subscription status."
+"Sign in to view installed applications, license keys, and subscription status.","توقيع في إلى عرض مُثبَّت التطبيقات, ترخيص المفاتيح, و اشتراك حالة."
 Site,الموقع
 Site Credentials,بيانات اعتماد الموقع
-Site Distribution Method,Site Distribution Method
+Site Distribution Method,الموقع التوزيع طريقة
 Site Folder,الموقع مجلد
 Site folder {0} deleted,الموقع مجلد {0} حُذف
 Site Name,اسم الموقع
@@ -619,7 +619,7 @@ Source price,المصدر السعر
 Source Purchase,المصدر شراء
 Source-code purchase completed.,المصدر الرمز شراء مكتمل.
 SSL Active,SSL نشط
-SSL Expires On,SSL Expires On
+SSL Expires On,SSL ينتهي في
 SSL Status,حالة SSL
 Stage,المرحلة
 Start Free Trial,ابدأ التجربة المجانية
@@ -639,15 +639,15 @@ Storage (GB),التخزين (GB)
 Subcontract,مقاول باطن
 Subdomain,Subdomain
 Subdomain Pattern,نمط النطاق الفرعي
-Subdomain Pattern is required in Subdomain mode,Subdomain Pattern is required in Subdomain mode
+Subdomain Pattern is required in Subdomain mode,نمط النطاق الفرعي مطلوب في Subdomain mode
 Subject,الموضوع
 Submit,إرسال
 Subscribe,Subscribe
 Subscribe to Application,Subscribe to Application
 Subscription,الاشتراك
-Subscription Activated,Subscription Activated
+Subscription Activated,الاشتراك مفعّل
 Subscription completed successfully.,Subscription completed successfully.
-Subscription Engine,Subscription Engine
+Subscription Engine,الاشتراك Engine
 Subscription {0},الاشتراك {0}
 Subscriptions,الاشتراكات
 Success,نجاح
@@ -680,14 +680,14 @@ Transparent Pricing,Transparent Pricing
 Trial,تجربة
 Trial Balance,ميزان المراجعة
 Trial Days,أيام التجربة
-Trial Ends On,Trial Ends On
+Trial Ends On,تجربة Ends في
 Trial License,تجربة الترخيص
 Trusted by enterprise teams worldwide,موثوق من فرق المؤسسات حول العالم
 Try adjusting your search or filters,Try adjusting your search or filters
 Unable to complete source-code purchase.,تعذّر مكتمل مصدر الرمز شراء.
 Unable to complete subscription.,تعذّر مكتمل اشتراك.
 Unable to install application.,تعذّر تثبيت طلب.
-Unable to reveal license key.,Unable to reveal license key.
+Unable to reveal license key.,تعذّر reveal ترخيص مفتاح.
 Unhealthy,Unhealthy
 Unit,وحدة
 Unit Inventory,مخزون الوحدات
@@ -713,7 +713,7 @@ Version,إصدار
 View Pricing,عرض الأسعار
 Warehouse,المستودع
 Warning: Some cleanup failed. Check error logs for details.,تحذير: بعض تنظيف فشل. فحص خطأ سجلات لـ التفاصيل.
-Website,Website
+Website,موقع إلكتروني
 Why ERPGenex,لماذا ERPGenex
 Workflow State,حالة سير العمل
 Working paper — not a statutory audit opinion,ورقة عمل — ليست رأي تدقيق قانوني
@@ -722,7 +722,7 @@ Workspaces,مساحات العمل
 Yearly,Yearly
 Yesterday,أمس
 You are ready to work in Core ERP.,أنت جاهز للعمل في ERP الأساسي.
-You can also paste this key in ErpGenEx Marketplace on your tenant site.,You can also paste this key in Erp Gen Ex Marketplace on your tenant site.
+You can also paste this key in ErpGenEx Marketplace on your tenant site.,أنت يمكن أيضاً لصق هذا مفتاح في تخطيط موارد المؤسسات Gen Ex السوق في خاصتك مستأجر موقع.
 Your Stack,مجموعتك
 إعدادات السيرفر,إعدادات السيرفر
 اختر حساب باي بال ورابط الدفع الذي يجب استخدامه.,اختر حساب باي بال ورابط الدفع الذي يجب استخدامه.
