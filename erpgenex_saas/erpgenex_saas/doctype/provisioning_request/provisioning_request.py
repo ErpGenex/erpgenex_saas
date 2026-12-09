@@ -1,8 +1,12 @@
 from frappe.model.document import Document
 import frappe
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name
 
 
 class ProvisioningRequest(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="PRV-", digits=5)
 	def on_trash(self):
 		"""Clean up related data when provisioning request is deleted"""
 		self.cleanup_provisioning_request()

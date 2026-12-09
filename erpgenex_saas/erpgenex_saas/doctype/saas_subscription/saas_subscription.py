@@ -3,9 +3,13 @@ from frappe import _
 from frappe.model.document import Document
 
 from erpgenex_saas.services.license_manager import LicenseManager
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name
 
 
 class SaaSSubscription(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="SAS-", digits=5)
 	def validate(self):
 		enabled = self.status in ("Trial", "Active", "Grace Period")
 		self.features_enabled = int(enabled)

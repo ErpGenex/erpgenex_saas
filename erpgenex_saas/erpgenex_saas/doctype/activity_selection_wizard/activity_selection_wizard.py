@@ -6,9 +6,13 @@ import json
 from frappe.model.document import Document
 
 from erpgenex_saas.services.activity_bundles import get_free_auto_install_apps, normalize_selected_apps
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name
 
 
 class ActivitySelectionWizard(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="ASW-", digits=5)
 	def validate(self):
 		self.validate_server_configuration()
 		self.update_selected_apps()

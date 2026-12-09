@@ -1,8 +1,12 @@
 import frappe
 from frappe.model.document import Document
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name
 
 
 class SaaSInvoice(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="SAI-", digits=5)
 	def on_trash(self):
 		"""Clean up related data when invoice is deleted"""
 		self.cleanup_invoice()
