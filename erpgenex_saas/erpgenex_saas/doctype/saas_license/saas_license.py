@@ -4,9 +4,13 @@ import secrets
 import hashlib
 import json
 from datetime import datetime, timedelta
+from omnexa_accounting.utils.enterprise_codes import ensure_invoice_name
 
 
 class SaaSLicense(Document):
+
+	def autoname(self):
+		ensure_invoice_name(self, prefix="SAAS-", digits=5)
 	def validate(self):
 		"""Validate license before saving"""
 		if not self.license_key:
