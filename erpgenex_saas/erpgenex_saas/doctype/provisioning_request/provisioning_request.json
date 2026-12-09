@@ -99,5 +99,6 @@
  "sort_field": "creation",
  "sort_order": "DESC",
  "track_changes": 1,
- "icon": "play"
+ "icon": "play",
+ "search_fields": "tenant,subscription,request_type,status"
 }

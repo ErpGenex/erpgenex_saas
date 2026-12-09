@@ -254,5 +254,6 @@
  "sort_field": "modified",
  "sort_order": "DESC",
  "track_changes": 1,
- "icon": "organization"
+ "icon": "organization",
+ "search_fields": "tenant_name,company_email,subdomain,domain"
 }

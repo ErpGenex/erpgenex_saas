@@ -97,5 +97,6 @@
  "sort_field": "creation",
  "sort_order": "DESC",
  "track_changes": 1,
- "icon": "receipt"
+ "icon": "receipt",
+ "search_fields": "tenant,subscription,status"
 }
