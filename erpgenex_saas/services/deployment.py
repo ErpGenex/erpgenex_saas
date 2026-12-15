@@ -239,10 +239,20 @@ class DeploymentService:
 		site_folder = tenant.site_folder or DeploymentService.resolve_site_folder(tenant.site_name or "")
 		running = service.is_running(site_folder) if site_folder else False
 
+		# Runs every 5 min per tenant — write fields directly so each check does
+		# not create a Version/Comment row and bloat tabVersion.
+		frappe.db.set_value(
+			"SaaS Tenant",
+			tenant.name,
+			{
+				"health_status": "Healthy" if healthy else "Unhealthy",
+				"service_status": "Running" if running else "Stopped",
+				"last_health_check": frappe.utils.now_datetime(),
+			},
+		)
 		tenant.health_status = "Healthy" if healthy else "Unhealthy"
 		tenant.service_status = "Running" if running else "Stopped"
 		tenant.last_health_check = frappe.utils.now_datetime()
-		tenant.save(ignore_permissions=True)
 
 		if tenant.port_number:
 			port_manager = PortManager()

@@ -94,12 +94,12 @@ class PortManager:
 	}, "name")
 		if not doc_name:
 			return
-		doc = frappe.get_doc("Allocated Port", doc_name)
-		doc.status = "Running"
+		# Called on every health check — write directly to avoid a Version row
+		# per check when nothing but the timestamp changed.
+		fields = {"status": "Running", "last_health_check": frappe.utils.now_datetime()}
 		if pid:
-			doc.service_pid = pid
-		doc.last_health_check = frappe.utils.now_datetime()
-		doc.save(ignore_permissions=True)
+			fields["service_pid"] = pid
+		frappe.db.set_value("Allocated Port", doc_name, fields)
 
 	def mark_failed(self, port: int, message: str = ""):
 		doc_name = frappe.db.get_value("Allocated Port", {"port_number": port
