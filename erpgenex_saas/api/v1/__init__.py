@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import frappe
+from frappe.rate_limiter import rate_limit
 
 from erpgenex_saas.api import portal
 from erpgenex_saas.services import MonitoringService, PackageBuilderService, SiteManagerService, SubscriptionService
@@ -91,8 +92,9 @@ def get_provisioning_status(request_name: str):
 		"message": doc.last_message,
 		"tenant": doc.tenant,
 		"last_message": doc.last_message,
-		"execution_log": doc.execution_log,
 	}
+	if frappe.session.user != "Guest":
+		status["execution_log"] = doc.execution_log
 	wizard_name = frappe.db.get_value(
 		"Activity Selection Wizard",
 		{"tenant_name": doc.tenant},
@@ -109,6 +111,7 @@ def get_provisioning_status(request_name: str):
 
 
 @frappe.whitelist(allow_guest=True)
+@rate_limit(limit=10, seconds=300)
 def start_provisioning(request_name: str):
 	from erpgenex_saas.services.provisioning import ProvisioningService
 
