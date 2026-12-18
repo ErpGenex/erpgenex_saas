@@ -181,6 +181,18 @@ def get_wizard_status(wizard_name):
 	}
 
 		wizard = frappe.get_doc("Activity Selection Wizard", wizard_name)
+		user = frappe.session.user
+		if user != "Guest":
+			staff = bool({"System Manager", "SaaS Admin"} & set(frappe.get_roles()))
+			if not staff:
+				from erpgenex_saas.api.customer import _user_tenant_names
+
+				try:
+					owned = wizard.tenant_name in _user_tenant_names(user)
+				except Exception:
+					owned = False
+				if not owned:
+					frappe.throw("Not permitted", frappe.PermissionError)
 		tenant = None
 		if frappe.db.exists("SaaS Tenant", wizard.tenant_name):
 			tenant = frappe.get_doc("SaaS Tenant", wizard.tenant_name)

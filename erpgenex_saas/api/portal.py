@@ -122,6 +122,7 @@ def create_tenant_and_subscription(
 	extra_users: int = 0,
 	extra_storage_gb: float = 0,
 ):
+	frappe.only_for(("System Manager", "SaaS Admin"))
 	plan_doc = frappe.get_doc("SaaS Plan", plan)
 	settings = frappe.get_single("SaaS Settings")
 	extra_users = int(extra_users or 0)
@@ -277,6 +278,7 @@ def update_application(tenant: str, application: str):
 
 @frappe.whitelist()
 def create_package(package_name: str, base_plan: str, support_level: str = "Business"):
+	frappe.only_for(("System Manager", "SaaS Admin"))
 	doc = frappe.get_doc(
 		{
 			"doctype": "SaaS Package",

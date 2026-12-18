@@ -104,9 +104,20 @@ def get_provisioning_status(request_name: str):
 	if wizard_name:
 		from erpgenex_saas.api.activity_wizard import get_wizard_status
 
-		wizard_status = get_wizard_status(wizard_name)
+		try:
+			wizard_status = get_wizard_status(wizard_name)
+		except frappe.PermissionError:
+			wizard_status = {"success": False}
 		if wizard_status.get("success"):
-			status.update(wizard_status)
+			if frappe.session.user == "Guest":
+				# Guests only get progress fields — never logs/tracebacks/URLs.
+				safe_keys = {
+					"status", "provisioning_status", "progress", "request_status",
+					"completed", "failed", "error_message", "tenant_status",
+				}
+				status.update({k: v for k, v in wizard_status.items() if k in safe_keys})
+			else:
+				status.update(wizard_status)
 	return status
 
 
