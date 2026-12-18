@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import frappe
+from frappe.utils import flt
 
 from erpgenex_saas.services import BillingService, CatalogService, LicenseManager, PaymentService, PricingService, ApplicationDistributionService
 from erpgenex_saas.services.activity_bundles import get_user_business_activity
@@ -292,6 +293,22 @@ def create_package(package_name: str, base_plan: str, support_level: str = "Busi
 
 @frappe.whitelist()
 def register_invoice_payment(invoice: str, provider: str, transaction_id: str, amount: float, payload=None):
+	# Payment registration is a billing mutation: callers may only settle
+	# invoices belonging to a tenant they own (staff bypass below).
+	if not frappe.db.exists("SaaS Invoice", invoice):
+		frappe.throw("Invoice not found")
+	invoice_tenant = frappe.db.get_value("SaaS Invoice", invoice, "tenant")
+	staff = bool({"System Manager", "SaaS Admin"} & set(frappe.get_roles()))
+	if not staff:
+		from erpgenex_saas.api.customer import _user_tenant_names
+
+		if not invoice_tenant or invoice_tenant not in _user_tenant_names(frappe.session.user):
+			frappe.throw("غير مصرح بتسجيل دفعة لهذه الفاتورة.", frappe.PermissionError)
+	amount = flt(amount)
+	if amount <= 0:
+		frappe.throw("Payment amount must be positive")
+	if transaction_id and frappe.db.exists("SaaS Payment", {"invoice": invoice, "transaction_id": transaction_id}):
+		frappe.throw("This transaction was already registered")
 	verification = PaymentService.verify_webhook(provider=provider, payload=payload or {}, signature=None)
 	paypal_account = PaymentService.get_paypal_account()
 	if not paypal_account["enabled"]:
